@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - World Clocks & TimeZones Time Estimator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 40px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #64748b;
+            font-size: 1rem;
+        }
+        
+        .extension-name {
+            color: #6366f1;
+            font-weight: 600;
+        }
+        
+        .last-updated {
+            display: inline-block;
+            background: #f1f5f9;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            color: #64748b;
+            margin-top: 16px;
+        }
+        
+        main {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: white;
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+        
+        .highlight-box h2 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+        
+        .highlight-box p {
+            opacity: 0.9;
+        }
+        
+        section {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        h2 .icon {
+            font-size: 1.5rem;
+        }
+        
+        h3 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #334155;
+            margin: 20px 0 12px 0;
+        }
+        
+        p {
+            color: #475569;
+            margin-bottom: 12px;
+        }
+        
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        li {
+            padding: 8px 0;
+            padding-left: 28px;
+            position: relative;
+            color: #475569;
+        }
+        
+        li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 14px;
+            width: 8px;
+            height: 8px;
+            background: #6366f1;
+            border-radius: 50%;
+        }
+        
+        .list-no::before {
+            background: #ef4444;
+        }
+        
+        .list-yes::before {
+            background: #10b981;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        th {
+            background: #f8fafc;
+            font-weight: 600;
+            color: #334155;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        tr:hover td {
+            background: #f8fafc;
+        }
+        
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        
+        .badge-green {
+            background: #dcfce7;
+            color: #166534;
+        }
+        
+        .badge-red {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .contact-box {
+            background: #f8fafc;
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 4px solid #6366f1;
+        }
+        
+        .contact-box p {
+            margin-bottom: 8px;
+        }
+        
+        .contact-box strong {
+            color: #1e293b;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 32px;
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+        
+        footer a {
+            color: #6366f1;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 640px) {
+            .container {
+                padding: 20px 16px;
+            }
+            
+            header, main {
+                padding: 24px;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🌐</div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">
+                <span class="extension-name">World Clocks & TimeZones Time Estimator</span><br>
+                Chrome Extension
+            </p>
+            <span class="last-updated">Last Updated: January 22, 2025</span>
+        </header>
+        
+        <main>
+            <div class="highlight-box">
+                <h2>🔒 Your Privacy is Protected</h2>
+                <p>We do NOT collect, store, or transmit any personal data. All your data stays on your device.</p>
+            </div>
+            
+            <section>
+                <h2><span class="icon">📋</span> Information Collection</h2>
+                
+                <h3>What We DON'T Collect</h3>
+                <ul>
+                    <li class="list-no">Personal information (name, email, address)</li>
+                    <li class="list-no">Browsing history</li>
+                    <li class="list-no">Location data</li>
+                    <li class="list-no">Usage analytics</li>
+                    <li class="list-no">Cookies or tracking data</li>
+                    <li class="list-no">Any data transmitted to external servers</li>
+                </ul>
+                
+                <h3>What We Store Locally</h3>
+                <p>The extension stores the following data <strong>locally on your device only</strong> using your browser's built-in IndexedDB storage:</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Clock configurations</td>
+                            <td>Your saved world clocks (title, timezone)</td>
+                        </tr>
+                        <tr>
+                            <td>Clock order</td>
+                            <td>The arrangement of your clocks</td>
+                        </tr>
+                        <tr>
+                            <td>Selected timezones</td>
+                            <td>Timezones chosen for the time estimator</td>
+                        </tr>
+                        <tr>
+                            <td>User preferences</td>
+                            <td>Slider position and UI settings</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <p>This data:</p>
+                <ul>
+                    <li class="list-yes">Never leaves your device</li>
+                    <li class="list-yes">Is stored in your browser's local storage (IndexedDB)</li>
+                    <li class="list-yes">Can be deleted by clearing browser data or uninstalling the extension</li>
+                    <li class="list-yes">Is not accessible to us or any third party</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2><span class="icon">🚫</span> Third-Party Services</h2>
+                <p>This extension does <strong>NOT</strong> use any third-party services, including:</p>
+                <ul>
+                    <li class="list-no">Analytics services (Google Analytics, etc.)</li>
+                    <li class="list-no">Advertising networks</li>
+                    <li class="list-no">External APIs</li>
+                    <li class="list-no">Cloud storage services</li>
+                    <li class="list-no">Social media integrations</li>
+                </ul>
+                <p>All timezone calculations are performed locally using your browser's built-in <code>Intl.DateTimeFormat</code> API.</p>
+            </section>
+            
+            <section>
+                <h2><span class="icon">🔑</span> Permissions</h2>
+                <p>The extension requests the following Chrome permission:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Permission</th>
+                            <th>Reason</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>storage</code></td>
+                            <td>Required to save your clock configurations and preferences locally using IndexedDB</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>This permission is used exclusively for local data storage and does not grant access to any external data or services.</p>
+            </section>
+            
+            <section>
+                <h2><span class="icon">🛡️</span> Data Security</h2>
+                <p>Since all data is stored locally on your device:</p>
+                <ul>
+                    <li class="list-yes">Your data is as secure as your device</li>
+                    <li class="list-yes">We cannot access your data</li>
+                    <li class="list-yes">We cannot lose or leak your data</li>
+                    <li class="list-yes">No data is transmitted over the internet</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2><span class="icon">🗑️</span> Data Retention & Deletion</h2>
+                <ul>
+                    <li>Data is stored locally until you delete it</li>
+                    <li>Uninstalling the extension removes all stored data</li>
+                    <li>You can clear data manually through Chrome's settings</li>
+                </ul>
+                <p>To manually clear extension data:</p>
+                <ol style="list-style: decimal; padding-left: 24px; color: #475569;">
+                    <li style="padding: 4px 0;">Go to <code>chrome://settings/siteData</code></li>
+                    <li style="padding: 4px 0;">Search for the extension</li>
+                    <li style="padding: 4px 0;">Click "Remove"</li>
+                </ol>
+            </section>
+            
+            <section>
+                <h2><span class="icon">👶</span> Children's Privacy</h2>
+                <p>This extension does not knowingly collect any information from children under 13 years of age. The extension does not collect any personal information from any user.</p>
+            </section>
+            
+            <section>
+                <h2><span class="icon">📝</span> Changes to This Policy</h2>
+                <p>We may update this privacy policy from time to time. Any changes will be reflected in the "Last Updated" date at the top of this document.</p>
+            </section>
+            
+            <section>
+                <h2><span class="icon">📧</span> Contact</h2>
+                <div class="contact-box">
+                    <p><strong>Developer:</strong> Praseen Mopal</p>
+                    <p><strong>Email:</strong> praseen@yahoo.com</p>
+                    <p><strong>GitHub:</strong> https://github.com/praseenr/world-clocks-extension/</p>
+                </div>
+            </section>
+            
+            <section>
+                <h2><span class="icon">✅</span> Consent</h2>
+                <p>By using this extension, you acknowledge that you have read and understood this privacy policy.</p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>World Clocks & TimeZones Time Estimator</p>
+            <p>© 2025 Praseen Mopal. All rights reserved.</p>
+            <p style="margin-top: 16px;">
+                <a href="https://github.com/[YOUR-USERNAME]/world-clocks-extension">View on GitHub</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
